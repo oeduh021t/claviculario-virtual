@@ -1,0 +1,10 @@
+mysql_data_claviculario/
+.env
+
+*.log
+vendor/
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
